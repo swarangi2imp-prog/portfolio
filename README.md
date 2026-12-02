@@ -2,12 +2,8 @@
 
 Static portfolio website (HTML, CSS, JavaScript). No build step.
 
-## Run locally (VS Code)
-1. Open this `portfolio` folder in VS Code (File → Open Folder).
-2. Install the **Live Server** extension.
-3. Right-click `index.html` → **Open with Live Server**.
-
-Opening `index.html` by double-click also works, but Live Server is recommended.
+## Run locally
+VS Code → install **Live Server** → right-click `index.html` → **Open with Live Server**.
 
 ## Publish on GitHub Pages
 1. Create a repository and upload everything in this folder (`index.html` at the top level).
